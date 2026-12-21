@@ -110,7 +110,7 @@ The output directory also contains genomic coordinates, window information and q
 
 ## Further information
 
-The [technical manual](docs/manual.md) explains additional options, including:
+The [technical manual](manual.md) explains additional options, including:
 
 - Repeat masking and callable-region selection
 - Sample subsetting
