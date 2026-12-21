@@ -1,5 +1,6 @@
 
 # VCF windows to FASTA
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25495396.svg)](https://doi.org/10.5281/zenodo.25495396)
 
 A lightweight, variant caller-agnostic toolkit for converting all-sites and SNP-only VCF/BCF datasets into IUPAC-coded FASTA alignments using customisable genomic windows for phylogenomics and population genomics.
 
