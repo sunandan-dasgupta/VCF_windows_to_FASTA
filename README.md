@@ -1,9 +1,7 @@
 
 # VCF windows to FASTA
 
-A lightweight toolkit for converting diploid VCF or BCF files into IUPAC-coded FASTA alignments using customisable genomic windows for phylogenomics and population genomics.
-
-The toolkit comprises three independent command-line programs, with no species-specific assumptions.
+A lightweight, variant caller-agnostic toolkit for converting all-sites and SNP-only VCF/BCF datasets into IUPAC-coded FASTA alignments using customisable genomic windows for phylogenomics and population genomics.
 
 ## Downloading and installing
 
