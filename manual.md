@@ -1,6 +1,6 @@
 # VCF Window to FASTA — detailed user manual
 
-[Back to the quick start](../README.md) 
+[Back to the quick start](README.md)
 
 A small, dependency-light toolkit for preparing reference-coordinate phylogenomic alignments from jointly genotyped, diploid nuclear/autosomal VCFs or BCFs. 
 
