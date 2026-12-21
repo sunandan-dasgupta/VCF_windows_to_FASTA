@@ -28,9 +28,39 @@ The toolkit has been successfully tested on Ubuntu, CSC Roihu and POND.
 
 ## Before you start
 
-Use a coordinate-sorted, jointly genotyped VCF or BCF containing diploid genotype calls. Perform your usual variant and genotype quality filtering beforehand.
 
-Both all-sites and SNP-only VCFs are supported. Raw gVCFs containing reference-confidence blocks are not supported.
+## Supported input files
+
+The toolkit supports a range of commonly used genomic datasets:
+
+| Input type | Supported |
+|---|---|
+| Uncompressed VCF (.vcf) | Yes |
+| Compressed VCF (.vcf.gz) | Yes |
+| Binary variant files (.bcf) | Yes |
+| All-sites VCF (variant and invariant sites) | Yes |
+| Biallelic SNP-only VCF | Yes |
+| Phased diploid genotypes | Yes |
+| Unphased diploid genotypes | Yes |
+| Multiallelic variants and indels | Skipped during FASTA conversion |
+| Raw gVCFs with reference-confidence blocks | Not supported for FASTA conversion |
+
+The toolkit is independent of the variant calling pipeline you used.
+Jointly genotyped VCFs generated using bcftools, GATK,
+DeepVariant etc workflows or other compatible callers
+can be used, provided they meet the input requirements.
+
+Use coordinate-sorted input containing diploid genotype
+calls and perform your usual variant and genotype quality
+filtering before running the toolkit.
+
+The converter retains invariant sites whenever they are
+available in the input. For SNP-only datasets, only the
+available eligible SNP positions are represented.
+
+No missing genotypes are imputed, and absent genomic
+positions are not reconstructed.
+
 
 ## 1. Extract your chromosome
 
