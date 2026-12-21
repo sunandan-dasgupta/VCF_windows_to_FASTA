@@ -24,6 +24,20 @@ chmod +x chromosome_VCF.sh generate_vcf-windows.py vcf_windows_to_fasta.py
 
 The toolkit has been successfully tested on Ubuntu, CSC Roihu and POND.
 
+
+### Test the installation (optional)
+
+To check that the toolkit works correctly in your
+computing environment, run:
+
+```bash
+python3 tests/test_logic.py -v
+bash tests/smoke_test.sh
+```
+
+Both tests use small toy datasets. 
+
+
 ## Before you start
 
 
