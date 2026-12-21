@@ -119,7 +119,6 @@ The [technical manual](docs/manual.md) explains additional options, including:
 - Handling exceptional non-diploid genotypes
 - Extracting individual windows and genomic coordinates
 
-See the [validation and performance report](docs/validation.md) for software testing and benchmarks.
 
 The toolkit does not impute genotypes or reconstruct absent invariant sites. It is a preprocessing tool, not a variant caller or a phylogenetic estimator.
 
